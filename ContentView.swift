@@ -128,7 +128,7 @@ struct ContentView: View {
                 Color(red: 0.05, green: 0.05, blue: 0.06).ignoresSafeArea()
                 HStack(spacing: 18) {
                     LCD(f: f)
-                        .scaleEffect(s, anchor: .topLeading)
+                        .scaleEffect(s, anchor: .center)
                         .frame(width: 128 * s, height: 64 * s)
                         .clipShape(RoundedRectangle(cornerRadius: 5 * s))
                         .padding(10)
