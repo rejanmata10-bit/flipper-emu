@@ -13,7 +13,7 @@ targets:
     info:
       path: Info.plist
       properties:
-        CFBundleDisplayName: Flipper Emu
+        CFBundleDisplayName: Flipper Test
         UILaunchScreen: {}
         UIRequiresFullScreen: true
         NSBluetoothAlwaysUsageDescription: Find and connect to your Flipper Zero over Bluetooth.
@@ -21,13 +21,9 @@ targets:
         UIStatusBarHidden: true
         UISupportedInterfaceOrientations: [UIInterfaceOrientationLandscapeLeft, UIInterfaceOrientationLandscapeRight]
         UISupportedInterfaceOrientations~ipad: [UIInterfaceOrientationLandscapeLeft, UIInterfaceOrientationLandscapeRight]
-    entitlements:
-      path: FlipperEmu.entitlements
-      properties:
-        com.apple.developer.networking.wifi-info: true
     settings:
       base:
-        PRODUCT_BUNDLE_IDENTIFIER: com.example.flipperemu
+        PRODUCT_BUNDLE_IDENTIFIER: com.rejanmata10bit.flipperemu.scarlet
         MARKETING_VERSION: "1.0"
         CURRENT_PROJECT_VERSION: "1"
         SWIFT_VERSION: "5.0"
